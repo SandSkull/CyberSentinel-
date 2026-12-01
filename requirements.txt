@@ -1,0 +1,7 @@
+pymongo
+redis
+pandas
+faker
+streamlit
+plotly
+python-dotenv
