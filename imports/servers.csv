@@ -1,0 +1,11 @@
+server_id,hostname,ip_address,service,criticality
+SRV001,web-prod,172.26.13.203,web,high
+SRV002,db-prod,10.67.2.122,database,critical
+SRV003,auth-server,192.168.234.25,authentication,critical
+SRV004,file-server,172.18.82.69,files,high
+SRV005,mail-server,10.51.48.190,mail,medium
+SRV006,vpn-gateway,10.135.200.89,vpn,high
+SRV007,backup-server,10.35.56.157,backup,medium
+SRV008,dev-server,10.80.196.49,development,low
+SRV009,hr-app,172.25.174.56,application,high
+SRV010,monitoring,192.168.4.1,monitoring,medium

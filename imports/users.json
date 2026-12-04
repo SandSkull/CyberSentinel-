@@ -1,0 +1,402 @@
+[
+  {
+    "user_id": "USR001",
+    "username": "lucie.marie",
+    "full_name": "Lucie Marie",
+    "email": "lucie.marie@cybersentinel.local",
+    "department": "RH",
+    "role": "employee"
+  },
+  {
+    "user_id": "USR002",
+    "username": "andre.traore",
+    "full_name": "André Traore",
+    "email": "andre.traore@cybersentinel.local",
+    "department": "Marketing",
+    "role": "employee"
+  },
+  {
+    "user_id": "USR003",
+    "username": "robert.moulin",
+    "full_name": "Robert Moulin",
+    "email": "robert.moulin@cybersentinel.local",
+    "department": "Ventes",
+    "role": "employee"
+  },
+  {
+    "user_id": "USR004",
+    "username": "maurice.joly",
+    "full_name": "Maurice Joly",
+    "email": "maurice.joly@cybersentinel.local",
+    "department": "RH",
+    "role": "sysadmin"
+  },
+  {
+    "user_id": "USR005",
+    "username": "nathalie.henry",
+    "full_name": "Nathalie Henry",
+    "email": "nathalie.henry@cybersentinel.local",
+    "department": "RH",
+    "role": "analyst"
+  },
+  {
+    "user_id": "USR006",
+    "username": "margaret.traore",
+    "full_name": "Margaret Traore",
+    "email": "margaret.traore@cybersentinel.local",
+    "department": "Support",
+    "role": "employee"
+  },
+  {
+    "user_id": "USR007",
+    "username": "emilie.fernandez",
+    "full_name": "Émilie Fernandez",
+    "email": "emilie.fernandez@cybersentinel.local",
+    "department": "Finance",
+    "role": "employee"
+  },
+  {
+    "user_id": "USR008",
+    "username": "jeanne.briand",
+    "full_name": "Jeanne Briand",
+    "email": "jeanne.briand@cybersentinel.local",
+    "department": "Ventes",
+    "role": "employee"
+  },
+  {
+    "user_id": "USR009",
+    "username": "arthur.martinez",
+    "full_name": "Arthur Martinez",
+    "email": "arthur.martinez@cybersentinel.local",
+    "department": "Finance",
+    "role": "analyst"
+  },
+  {
+    "user_id": "USR010",
+    "username": "eric.carpentier",
+    "full_name": "Éric Carpentier",
+    "email": "eric.carpentier@cybersentinel.local",
+    "department": "Ventes",
+    "role": "sysadmin"
+  },
+  {
+    "user_id": "USR011",
+    "username": "nicolas.bodin",
+    "full_name": "Nicolas Bodin",
+    "email": "nicolas.bodin@cybersentinel.local",
+    "department": "Support",
+    "role": "employee"
+  },
+  {
+    "user_id": "USR012",
+    "username": "josette.michel",
+    "full_name": "Josette Michel",
+    "email": "josette.michel@cybersentinel.local",
+    "department": "Direction",
+    "role": "analyst"
+  },
+  {
+    "user_id": "USR013",
+    "username": "gabrielle.philippe",
+    "full_name": "Gabrielle Philippe",
+    "email": "gabrielle.philippe@cybersentinel.local",
+    "department": "Marketing",
+    "role": "manager"
+  },
+  {
+    "user_id": "USR014",
+    "username": "michelle.delahaye",
+    "full_name": "Michelle Delahaye",
+    "email": "michelle.delahaye@cybersentinel.local",
+    "department": "Finance",
+    "role": "manager"
+  },
+  {
+    "user_id": "USR015",
+    "username": "martine.morvan",
+    "full_name": "Martine Morvan",
+    "email": "martine.morvan@cybersentinel.local",
+    "department": "IT",
+    "role": "sysadmin"
+  },
+  {
+    "user_id": "USR016",
+    "username": "astrid.vasseur",
+    "full_name": "Astrid Vasseur",
+    "email": "astrid.vasseur@cybersentinel.local",
+    "department": "Support",
+    "role": "employee"
+  },
+  {
+    "user_id": "USR017",
+    "username": "caroline.pruvost",
+    "full_name": "Caroline Pruvost",
+    "email": "caroline.pruvost@cybersentinel.local",
+    "department": "Marketing",
+    "role": "employee"
+  },
+  {
+    "user_id": "USR018",
+    "username": "roger.robert",
+    "full_name": "Roger Robert",
+    "email": "roger.robert@cybersentinel.local",
+    "department": "Ventes",
+    "role": "manager"
+  },
+  {
+    "user_id": "USR019",
+    "username": "patricia.leroux",
+    "full_name": "Patricia Leroux",
+    "email": "patricia.leroux@cybersentinel.local",
+    "department": "Production",
+    "role": "employee"
+  },
+  {
+    "user_id": "USR020",
+    "username": "marthe.briand",
+    "full_name": "Marthe Briand",
+    "email": "marthe.briand@cybersentinel.local",
+    "department": "RH",
+    "role": "developer"
+  },
+  {
+    "user_id": "USR021",
+    "username": "zacharie.lopes",
+    "full_name": "Zacharie Lopes",
+    "email": "zacharie.lopes@cybersentinel.local",
+    "department": "RH",
+    "role": "employee"
+  },
+  {
+    "user_id": "USR022",
+    "username": "honore.fabre",
+    "full_name": "Honoré Fabre",
+    "email": "honore.fabre@cybersentinel.local",
+    "department": "Production",
+    "role": "analyst"
+  },
+  {
+    "user_id": "USR023",
+    "username": "paulette.marques",
+    "full_name": "Paulette Marques",
+    "email": "paulette.marques@cybersentinel.local",
+    "department": "Marketing",
+    "role": "manager"
+  },
+  {
+    "user_id": "USR024",
+    "username": "francois.morin",
+    "full_name": "François Morin",
+    "email": "francois.morin@cybersentinel.local",
+    "department": "Finance",
+    "role": "sysadmin"
+  },
+  {
+    "user_id": "USR025",
+    "username": "alex.pereira",
+    "full_name": "Alex Pereira",
+    "email": "alex.pereira@cybersentinel.local",
+    "department": "Direction",
+    "role": "analyst"
+  },
+  {
+    "user_id": "USR026",
+    "username": "agathe.barre",
+    "full_name": "Agathe Barre",
+    "email": "agathe.barre@cybersentinel.local",
+    "department": "RH",
+    "role": "developer"
+  },
+  {
+    "user_id": "USR027",
+    "username": "josette.aubry",
+    "full_name": "Josette Aubry",
+    "email": "josette.aubry@cybersentinel.local",
+    "department": "RH",
+    "role": "analyst"
+  },
+  {
+    "user_id": "USR028",
+    "username": "susan.bertrand",
+    "full_name": "Susan Bertrand",
+    "email": "susan.bertrand@cybersentinel.local",
+    "department": "Marketing",
+    "role": "manager"
+  },
+  {
+    "user_id": "USR029",
+    "username": "nathalie.jacques",
+    "full_name": "Nathalie Jacques",
+    "email": "nathalie.jacques@cybersentinel.local",
+    "department": "Production",
+    "role": "analyst"
+  },
+  {
+    "user_id": "USR030",
+    "username": "elise.denis",
+    "full_name": "Élise Denis",
+    "email": "elise.denis@cybersentinel.local",
+    "department": "Ventes",
+    "role": "sysadmin"
+  },
+  {
+    "user_id": "USR031",
+    "username": "alexandria.chevalier",
+    "full_name": "Alexandria Chevalier",
+    "email": "alexandria.chevalier@cybersentinel.local",
+    "department": "RH",
+    "role": "employee"
+  },
+  {
+    "user_id": "USR032",
+    "username": "francoise.cousin",
+    "full_name": "Françoise Cousin",
+    "email": "francoise.cousin@cybersentinel.local",
+    "department": "Ventes",
+    "role": "manager"
+  },
+  {
+    "user_id": "USR033",
+    "username": "veronique.techer",
+    "full_name": "Véronique Techer",
+    "email": "veronique.techer@cybersentinel.local",
+    "department": "Marketing",
+    "role": "employee"
+  },
+  {
+    "user_id": "USR034",
+    "username": "laure.etienne",
+    "full_name": "Laure Étienne",
+    "email": "laure.etienne@cybersentinel.local",
+    "department": "Ventes",
+    "role": "manager"
+  },
+  {
+    "user_id": "USR035",
+    "username": "hortense.olivier",
+    "full_name": "Hortense Olivier",
+    "email": "hortense.olivier@cybersentinel.local",
+    "department": "RH",
+    "role": "developer"
+  },
+  {
+    "user_id": "USR036",
+    "username": "maryse.muller",
+    "full_name": "Maryse Muller",
+    "email": "maryse.muller@cybersentinel.local",
+    "department": "Marketing",
+    "role": "developer"
+  },
+  {
+    "user_id": "USR037",
+    "username": "benjamin.peltier",
+    "full_name": "Benjamin Peltier",
+    "email": "benjamin.peltier@cybersentinel.local",
+    "department": "Production",
+    "role": "employee"
+  },
+  {
+    "user_id": "USR038",
+    "username": "michel.leleu",
+    "full_name": "Michel Leleu",
+    "email": "michel.leleu@cybersentinel.local",
+    "department": "Production",
+    "role": "employee"
+  },
+  {
+    "user_id": "USR039",
+    "username": "stephane.chevalier",
+    "full_name": "Stéphane Chevalier",
+    "email": "stephane.chevalier@cybersentinel.local",
+    "department": "Ventes",
+    "role": "sysadmin"
+  },
+  {
+    "user_id": "USR040",
+    "username": "dominique.rey",
+    "full_name": "Dominique Rey",
+    "email": "dominique.rey@cybersentinel.local",
+    "department": "Marketing",
+    "role": "sysadmin"
+  },
+  {
+    "user_id": "USR041",
+    "username": "eugene.gillet",
+    "full_name": "Eugène Gillet",
+    "email": "eugene.gillet@cybersentinel.local",
+    "department": "RH",
+    "role": "analyst"
+  },
+  {
+    "user_id": "USR042",
+    "username": "roger.desousa",
+    "full_name": "Roger De Sousa",
+    "email": "roger.desousa@cybersentinel.local",
+    "department": "IT",
+    "role": "analyst"
+  },
+  {
+    "user_id": "USR043",
+    "username": "luce.marchal",
+    "full_name": "Luce Marchal",
+    "email": "luce.marchal@cybersentinel.local",
+    "department": "Ventes",
+    "role": "employee"
+  },
+  {
+    "user_id": "USR044",
+    "username": "isaac.lemaitre",
+    "full_name": "Isaac Lemaître",
+    "email": "isaac.lemaitre@cybersentinel.local",
+    "department": "Direction",
+    "role": "developer"
+  },
+  {
+    "user_id": "USR045",
+    "username": "adrienne.lacroix",
+    "full_name": "Adrienne Lacroix",
+    "email": "adrienne.lacroix@cybersentinel.local",
+    "department": "Marketing",
+    "role": "sysadmin"
+  },
+  {
+    "user_id": "USR046",
+    "username": "marguerite.dacosta",
+    "full_name": "Marguerite Da Costa",
+    "email": "marguerite.dacosta@cybersentinel.local",
+    "department": "Ventes",
+    "role": "sysadmin"
+  },
+  {
+    "user_id": "USR047",
+    "username": "martine.normand",
+    "full_name": "Martine Normand",
+    "email": "martine.normand@cybersentinel.local",
+    "department": "Production",
+    "role": "manager"
+  },
+  {
+    "user_id": "USR048",
+    "username": "madeleine.guerin",
+    "full_name": "Madeleine Guérin",
+    "email": "madeleine.guerin@cybersentinel.local",
+    "department": "Finance",
+    "role": "employee"
+  },
+  {
+    "user_id": "USR049",
+    "username": "julie.bousquet",
+    "full_name": "Julie Bousquet",
+    "email": "julie.bousquet@cybersentinel.local",
+    "department": "Finance",
+    "role": "manager"
+  },
+  {
+    "user_id": "USR050",
+    "username": "jean.joubert",
+    "full_name": "Jean Joubert",
+    "email": "jean.joubert@cybersentinel.local",
+    "department": "Production",
+    "role": "developer"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "incident_id": "INC900",
+  "incident_type": "brute_force",
+  "title": "Compromission du compte nathalie.henry (simulation)",
+  "severity": "critical",
+  "status": "open",
+  "user_id": "USR005",
+  "device_id": "DEV007",
+  "server_id": "SRV002",
+  "detected_at": "2026-12-04T00:47:27Z",
+  "description": "Scénario simulé : 15 échecs de connexion depuis 203.0.113.118, connexion réussie, élévation de privilèges, accès fichiers et transferts de données."
+}
