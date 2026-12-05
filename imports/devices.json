@@ -1,0 +1,546 @@
+[
+  {
+    "device_id": "DEV001",
+    "user_id": "USR001",
+    "hostname": "LAP-001",
+    "device_type": "laptop",
+    "os": "Windows 11",
+    "ip_address": "192.168.236.173"
+  },
+  {
+    "device_id": "DEV002",
+    "user_id": "USR002",
+    "hostname": "WOR-002",
+    "device_type": "workstation",
+    "os": "Ubuntu 22.04",
+    "ip_address": "172.23.7.22"
+  },
+  {
+    "device_id": "DEV003",
+    "user_id": "USR002",
+    "hostname": "MOB-003",
+    "device_type": "mobile",
+    "os": "iOS 17",
+    "ip_address": "192.168.28.163"
+  },
+  {
+    "device_id": "DEV004",
+    "user_id": "USR003",
+    "hostname": "MOB-004",
+    "device_type": "mobile",
+    "os": "Android 14",
+    "ip_address": "10.161.131.15"
+  },
+  {
+    "device_id": "DEV005",
+    "user_id": "USR003",
+    "hostname": "WOR-005",
+    "device_type": "workstation",
+    "os": "Ubuntu 22.04",
+    "ip_address": "172.22.192.95"
+  },
+  {
+    "device_id": "DEV006",
+    "user_id": "USR004",
+    "hostname": "WOR-006",
+    "device_type": "workstation",
+    "os": "Windows 11",
+    "ip_address": "192.168.161.29"
+  },
+  {
+    "device_id": "DEV007",
+    "user_id": "USR005",
+    "hostname": "MOB-007",
+    "device_type": "mobile",
+    "os": "iOS 17",
+    "ip_address": "10.202.144.67"
+  },
+  {
+    "device_id": "DEV008",
+    "user_id": "USR005",
+    "hostname": "DES-008",
+    "device_type": "desktop",
+    "os": "Windows 11",
+    "ip_address": "192.168.135.158"
+  },
+  {
+    "device_id": "DEV009",
+    "user_id": "USR006",
+    "hostname": "MOB-009",
+    "device_type": "mobile",
+    "os": "Android 14",
+    "ip_address": "10.134.134.17"
+  },
+  {
+    "device_id": "DEV010",
+    "user_id": "USR006",
+    "hostname": "LAP-010",
+    "device_type": "laptop",
+    "os": "Windows 11",
+    "ip_address": "192.168.204.126"
+  },
+  {
+    "device_id": "DEV011",
+    "user_id": "USR007",
+    "hostname": "DES-011",
+    "device_type": "desktop",
+    "os": "Windows 10",
+    "ip_address": "172.20.109.54"
+  },
+  {
+    "device_id": "DEV012",
+    "user_id": "USR008",
+    "hostname": "LAP-012",
+    "device_type": "laptop",
+    "os": "Ubuntu 22.04",
+    "ip_address": "192.168.24.31"
+  },
+  {
+    "device_id": "DEV013",
+    "user_id": "USR008",
+    "hostname": "MOB-013",
+    "device_type": "mobile",
+    "os": "iOS 17",
+    "ip_address": "10.81.233.41"
+  },
+  {
+    "device_id": "DEV014",
+    "user_id": "USR009",
+    "hostname": "WOR-014",
+    "device_type": "workstation",
+    "os": "Ubuntu 22.04",
+    "ip_address": "192.168.32.134"
+  },
+  {
+    "device_id": "DEV015",
+    "user_id": "USR009",
+    "hostname": "LAP-015",
+    "device_type": "laptop",
+    "os": "macOS 14",
+    "ip_address": "172.30.250.67"
+  },
+  {
+    "device_id": "DEV016",
+    "user_id": "USR010",
+    "hostname": "WOR-016",
+    "device_type": "workstation",
+    "os": "Windows 11",
+    "ip_address": "192.168.5.224"
+  },
+  {
+    "device_id": "DEV017",
+    "user_id": "USR010",
+    "hostname": "LAP-017",
+    "device_type": "laptop",
+    "os": "Ubuntu 22.04",
+    "ip_address": "192.168.136.157"
+  },
+  {
+    "device_id": "DEV018",
+    "user_id": "USR011",
+    "hostname": "DES-018",
+    "device_type": "desktop",
+    "os": "Windows 10",
+    "ip_address": "192.168.150.69"
+  },
+  {
+    "device_id": "DEV019",
+    "user_id": "USR012",
+    "hostname": "WOR-019",
+    "device_type": "workstation",
+    "os": "Ubuntu 22.04",
+    "ip_address": "172.16.26.149"
+  },
+  {
+    "device_id": "DEV020",
+    "user_id": "USR013",
+    "hostname": "LAP-020",
+    "device_type": "laptop",
+    "os": "macOS 14",
+    "ip_address": "192.168.134.218"
+  },
+  {
+    "device_id": "DEV021",
+    "user_id": "USR013",
+    "hostname": "WOR-021",
+    "device_type": "workstation",
+    "os": "Ubuntu 22.04",
+    "ip_address": "192.168.54.123"
+  },
+  {
+    "device_id": "DEV022",
+    "user_id": "USR014",
+    "hostname": "WOR-022",
+    "device_type": "workstation",
+    "os": "Ubuntu 22.04",
+    "ip_address": "192.168.101.215"
+  },
+  {
+    "device_id": "DEV023",
+    "user_id": "USR015",
+    "hostname": "LAP-023",
+    "device_type": "laptop",
+    "os": "macOS 14",
+    "ip_address": "10.82.182.142"
+  },
+  {
+    "device_id": "DEV024",
+    "user_id": "USR015",
+    "hostname": "WOR-024",
+    "device_type": "workstation",
+    "os": "Windows 11",
+    "ip_address": "192.168.0.74"
+  },
+  {
+    "device_id": "DEV025",
+    "user_id": "USR016",
+    "hostname": "LAP-025",
+    "device_type": "laptop",
+    "os": "Ubuntu 22.04",
+    "ip_address": "192.168.9.248"
+  },
+  {
+    "device_id": "DEV026",
+    "user_id": "USR017",
+    "hostname": "DES-026",
+    "device_type": "desktop",
+    "os": "Windows 11",
+    "ip_address": "10.157.114.125"
+  },
+  {
+    "device_id": "DEV027",
+    "user_id": "USR018",
+    "hostname": "LAP-027",
+    "device_type": "laptop",
+    "os": "Windows 11",
+    "ip_address": "10.40.82.216"
+  },
+  {
+    "device_id": "DEV028",
+    "user_id": "USR019",
+    "hostname": "MOB-028",
+    "device_type": "mobile",
+    "os": "Android 14",
+    "ip_address": "10.35.111.210"
+  },
+  {
+    "device_id": "DEV029",
+    "user_id": "USR019",
+    "hostname": "DES-029",
+    "device_type": "desktop",
+    "os": "Windows 11",
+    "ip_address": "192.168.65.188"
+  },
+  {
+    "device_id": "DEV030",
+    "user_id": "USR020",
+    "hostname": "MOB-030",
+    "device_type": "mobile",
+    "os": "Android 14",
+    "ip_address": "192.168.84.139"
+  },
+  {
+    "device_id": "DEV031",
+    "user_id": "USR020",
+    "hostname": "WOR-031",
+    "device_type": "workstation",
+    "os": "Windows 11",
+    "ip_address": "172.29.138.88"
+  },
+  {
+    "device_id": "DEV032",
+    "user_id": "USR021",
+    "hostname": "DES-032",
+    "device_type": "desktop",
+    "os": "Windows 10",
+    "ip_address": "10.102.253.69"
+  },
+  {
+    "device_id": "DEV033",
+    "user_id": "USR022",
+    "hostname": "WOR-033",
+    "device_type": "workstation",
+    "os": "Windows 11",
+    "ip_address": "192.168.191.48"
+  },
+  {
+    "device_id": "DEV034",
+    "user_id": "USR023",
+    "hostname": "MOB-034",
+    "device_type": "mobile",
+    "os": "Android 14",
+    "ip_address": "172.30.114.147"
+  },
+  {
+    "device_id": "DEV035",
+    "user_id": "USR023",
+    "hostname": "DES-035",
+    "device_type": "desktop",
+    "os": "Windows 11",
+    "ip_address": "10.32.200.0"
+  },
+  {
+    "device_id": "DEV036",
+    "user_id": "USR024",
+    "hostname": "WOR-036",
+    "device_type": "workstation",
+    "os": "Ubuntu 22.04",
+    "ip_address": "172.23.93.25"
+  },
+  {
+    "device_id": "DEV037",
+    "user_id": "USR025",
+    "hostname": "DES-037",
+    "device_type": "desktop",
+    "os": "Windows 11",
+    "ip_address": "192.168.36.89"
+  },
+  {
+    "device_id": "DEV038",
+    "user_id": "USR025",
+    "hostname": "LAP-038",
+    "device_type": "laptop",
+    "os": "Windows 11",
+    "ip_address": "192.168.117.55"
+  },
+  {
+    "device_id": "DEV039",
+    "user_id": "USR026",
+    "hostname": "LAP-039",
+    "device_type": "laptop",
+    "os": "Windows 11",
+    "ip_address": "10.169.45.236"
+  },
+  {
+    "device_id": "DEV040",
+    "user_id": "USR026",
+    "hostname": "LAP-040",
+    "device_type": "laptop",
+    "os": "Windows 11",
+    "ip_address": "10.142.148.146"
+  },
+  {
+    "device_id": "DEV041",
+    "user_id": "USR027",
+    "hostname": "LAP-041",
+    "device_type": "laptop",
+    "os": "macOS 14",
+    "ip_address": "192.168.67.190"
+  },
+  {
+    "device_id": "DEV042",
+    "user_id": "USR028",
+    "hostname": "WOR-042",
+    "device_type": "workstation",
+    "os": "Windows 11",
+    "ip_address": "192.168.242.1"
+  },
+  {
+    "device_id": "DEV043",
+    "user_id": "USR029",
+    "hostname": "DES-043",
+    "device_type": "desktop",
+    "os": "Windows 10",
+    "ip_address": "10.208.106.41"
+  },
+  {
+    "device_id": "DEV044",
+    "user_id": "USR030",
+    "hostname": "MOB-044",
+    "device_type": "mobile",
+    "os": "iOS 17",
+    "ip_address": "10.220.178.189"
+  },
+  {
+    "device_id": "DEV045",
+    "user_id": "USR031",
+    "hostname": "LAP-045",
+    "device_type": "laptop",
+    "os": "Windows 11",
+    "ip_address": "172.30.241.221"
+  },
+  {
+    "device_id": "DEV046",
+    "user_id": "USR032",
+    "hostname": "MOB-046",
+    "device_type": "mobile",
+    "os": "iOS 17",
+    "ip_address": "192.168.50.99"
+  },
+  {
+    "device_id": "DEV047",
+    "user_id": "USR032",
+    "hostname": "MOB-047",
+    "device_type": "mobile",
+    "os": "iOS 17",
+    "ip_address": "10.173.185.18"
+  },
+  {
+    "device_id": "DEV048",
+    "user_id": "USR033",
+    "hostname": "LAP-048",
+    "device_type": "laptop",
+    "os": "macOS 14",
+    "ip_address": "10.97.99.15"
+  },
+  {
+    "device_id": "DEV049",
+    "user_id": "USR034",
+    "hostname": "LAP-049",
+    "device_type": "laptop",
+    "os": "Windows 11",
+    "ip_address": "192.168.216.0"
+  },
+  {
+    "device_id": "DEV050",
+    "user_id": "USR034",
+    "hostname": "MOB-050",
+    "device_type": "mobile",
+    "os": "iOS 17",
+    "ip_address": "10.127.230.161"
+  },
+  {
+    "device_id": "DEV051",
+    "user_id": "USR035",
+    "hostname": "DES-051",
+    "device_type": "desktop",
+    "os": "Windows 11",
+    "ip_address": "10.50.33.23"
+  },
+  {
+    "device_id": "DEV052",
+    "user_id": "USR036",
+    "hostname": "MOB-052",
+    "device_type": "mobile",
+    "os": "Android 14",
+    "ip_address": "10.7.142.87"
+  },
+  {
+    "device_id": "DEV053",
+    "user_id": "USR037",
+    "hostname": "DES-053",
+    "device_type": "desktop",
+    "os": "Windows 10",
+    "ip_address": "10.121.6.187"
+  },
+  {
+    "device_id": "DEV054",
+    "user_id": "USR038",
+    "hostname": "DES-054",
+    "device_type": "desktop",
+    "os": "Windows 11",
+    "ip_address": "10.246.116.156"
+  },
+  {
+    "device_id": "DEV055",
+    "user_id": "USR039",
+    "hostname": "LAP-055",
+    "device_type": "laptop",
+    "os": "Windows 11",
+    "ip_address": "10.30.5.117"
+  },
+  {
+    "device_id": "DEV056",
+    "user_id": "USR040",
+    "hostname": "LAP-056",
+    "device_type": "laptop",
+    "os": "Windows 11",
+    "ip_address": "10.199.229.92"
+  },
+  {
+    "device_id": "DEV057",
+    "user_id": "USR040",
+    "hostname": "DES-057",
+    "device_type": "desktop",
+    "os": "Windows 11",
+    "ip_address": "172.30.143.109"
+  },
+  {
+    "device_id": "DEV058",
+    "user_id": "USR041",
+    "hostname": "MOB-058",
+    "device_type": "mobile",
+    "os": "iOS 17",
+    "ip_address": "172.31.146.207"
+  },
+  {
+    "device_id": "DEV059",
+    "user_id": "USR042",
+    "hostname": "MOB-059",
+    "device_type": "mobile",
+    "os": "Android 14",
+    "ip_address": "10.111.118.125"
+  },
+  {
+    "device_id": "DEV060",
+    "user_id": "USR043",
+    "hostname": "MOB-060",
+    "device_type": "mobile",
+    "os": "Android 14",
+    "ip_address": "10.31.53.212"
+  },
+  {
+    "device_id": "DEV061",
+    "user_id": "USR044",
+    "hostname": "WOR-061",
+    "device_type": "workstation",
+    "os": "Windows 11",
+    "ip_address": "192.168.25.172"
+  },
+  {
+    "device_id": "DEV062",
+    "user_id": "USR045",
+    "hostname": "MOB-062",
+    "device_type": "mobile",
+    "os": "iOS 17",
+    "ip_address": "192.168.80.155"
+  },
+  {
+    "device_id": "DEV063",
+    "user_id": "USR046",
+    "hostname": "DES-063",
+    "device_type": "desktop",
+    "os": "Windows 10",
+    "ip_address": "10.41.4.94"
+  },
+  {
+    "device_id": "DEV064",
+    "user_id": "USR047",
+    "hostname": "LAP-064",
+    "device_type": "laptop",
+    "os": "macOS 14",
+    "ip_address": "10.34.203.196"
+  },
+  {
+    "device_id": "DEV065",
+    "user_id": "USR048",
+    "hostname": "LAP-065",
+    "device_type": "laptop",
+    "os": "macOS 14",
+    "ip_address": "192.168.206.187"
+  },
+  {
+    "device_id": "DEV066",
+    "user_id": "USR048",
+    "hostname": "WOR-066",
+    "device_type": "workstation",
+    "os": "Ubuntu 22.04",
+    "ip_address": "10.126.15.240"
+  },
+  {
+    "device_id": "DEV067",
+    "user_id": "USR049",
+    "hostname": "MOB-067",
+    "device_type": "mobile",
+    "os": "Android 14",
+    "ip_address": "192.168.41.249"
+  },
+  {
+    "device_id": "DEV068",
+    "user_id": "USR050",
+    "hostname": "LAP-068",
+    "device_type": "laptop",
+    "os": "Windows 11",
+    "ip_address": "172.26.31.179"
+  }
+]

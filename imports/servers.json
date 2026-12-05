@@ -1,0 +1,72 @@
+[
+  {
+    "server_id": "SRV001",
+    "hostname": "web-prod",
+    "ip_address": "172.26.13.203",
+    "service": "web",
+    "criticality": "high"
+  },
+  {
+    "server_id": "SRV002",
+    "hostname": "db-prod",
+    "ip_address": "10.67.2.122",
+    "service": "database",
+    "criticality": "critical"
+  },
+  {
+    "server_id": "SRV003",
+    "hostname": "auth-server",
+    "ip_address": "192.168.234.25",
+    "service": "authentication",
+    "criticality": "critical"
+  },
+  {
+    "server_id": "SRV004",
+    "hostname": "file-server",
+    "ip_address": "172.18.82.69",
+    "service": "files",
+    "criticality": "high"
+  },
+  {
+    "server_id": "SRV005",
+    "hostname": "mail-server",
+    "ip_address": "10.51.48.190",
+    "service": "mail",
+    "criticality": "medium"
+  },
+  {
+    "server_id": "SRV006",
+    "hostname": "vpn-gateway",
+    "ip_address": "10.135.200.89",
+    "service": "vpn",
+    "criticality": "high"
+  },
+  {
+    "server_id": "SRV007",
+    "hostname": "backup-server",
+    "ip_address": "10.35.56.157",
+    "service": "backup",
+    "criticality": "medium"
+  },
+  {
+    "server_id": "SRV008",
+    "hostname": "dev-server",
+    "ip_address": "10.80.196.49",
+    "service": "development",
+    "criticality": "low"
+  },
+  {
+    "server_id": "SRV009",
+    "hostname": "hr-app",
+    "ip_address": "172.25.174.56",
+    "service": "application",
+    "criticality": "high"
+  },
+  {
+    "server_id": "SRV010",
+    "hostname": "monitoring",
+    "ip_address": "192.168.4.1",
+    "service": "monitoring",
+    "criticality": "medium"
+  }
+]

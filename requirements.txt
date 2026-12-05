@@ -1,7 +1,8 @@
-pymongo
+﻿pymongo
 redis
 pandas
 faker
 streamlit
 plotly
 python-dotenv
+cassandra-driver
