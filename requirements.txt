@@ -6,3 +6,4 @@ streamlit
 plotly
 python-dotenv
 cassandra-driver
+neo4j

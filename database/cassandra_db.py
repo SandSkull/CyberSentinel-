@@ -151,7 +151,7 @@ def target_tables(event):
     return tables
 
 
-def insert_events(session, events, concurrency=50):
+def insert_events(session, events, concurrency=5):
     """Écrit les événements dans toutes les tables concernées. Retourne le nombre de lignes écrites."""
     prepared = {}
     for table in PARTITION_KEYS:

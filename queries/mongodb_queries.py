@@ -71,3 +71,72 @@ def delete_record(collection_name, record_id):
 # Count records
 def count_records(collection_name):
     return collections[collection_name].count_documents({})
+
+
+# Get the total number of records in every collection
+def get_database_statistics():
+
+    statistics = {}
+
+    for collection_name, collection in collections.items():
+        statistics[collection_name] = collection.count_documents({})
+
+    return statistics
+
+
+# Get the most recent or first records for inspection
+def get_sample_records(collection_name, limit=5):
+
+    collection = collections[collection_name]
+
+    return list(
+        collection.find({}, {"_id": 0}).limit(limit)
+    )
+
+
+# 1. FIND INCIDENTS BY SEVERITY
+def get_incidents_by_severity(severity):
+
+    return list(
+        collections["incidents"].find(
+            {"severity": severity},
+            {"_id": 0}
+        )
+    )
+
+
+# 2. FIND UNRESOLVED INCIDENTS
+def get_unresolved_incidents():
+
+    return list(
+        collections["incidents"].find(
+            {"status": {"$nin": ["resolved", "closed"]}},
+            {"_id": 0}
+        )
+    )
+
+
+# 3. FIND DEVICES BELONGING TO A USER
+def get_devices_by_user(user_id):
+
+    return list(
+        collections["devices"].find(
+            {"user_id": user_id},
+            {"_id": 0}
+        )
+    )
+
+
+# 4. COUNT INCIDENTS BY SEVERITY
+def count_incidents_by_severity():
+
+    pipeline = [
+        {
+            "$group": {
+                "_id": "$severity",
+                "total": {"$sum": 1}
+            }
+        }
+    ]
+
+    return list(collections["incidents"].aggregate(pipeline))
